@@ -1,10 +1,10 @@
 AltSIP-Update-1
-version=0.1.428
-sequence=428
+version=0.1.429
+sequence=429
 channel=wpf-review
 architecture=x64
-url=https://github.com/AlternixApps/AltSIP-Releases/releases/download/windows-wpf-beta-0.1.428/AltSIP-WPF-W428.zip
-bytes=111073262
-sha256=a8eac831608dbf1e367cebe478d3f1eca61867909d513b62e2ce9919533b8b45
+url=https://github.com/AlternixApps/AltSIP-Releases/releases/download/windows-wpf-beta-0.1.429/AltSIP-WPF-W429.zip
+bytes=111076244
+sha256=e602cd09511637017b74e5f99f5e574029f1389371b86e462dbfa02d88549106
 kind=ZIP
-expires=1799613021
+expires=1799618657
