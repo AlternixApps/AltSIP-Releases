@@ -1,10 +1,10 @@
 AltSIP-Update-1
-version=0.1.117
-sequence=131
+version=0.1.118
+sequence=132
 channel=swift-owner-beta
 architecture=x86_64
-url=https://github.com/AlternixApps/AltSIP-Releases/releases/download/macos-swift-beta-0.1.117-build131/AltSIP-Swift-0.1.117-build131-x86_64.zip
-bytes=41977499
-sha256=f9cc431aa05d1a335bf902d0c692ff8753eff20737cb750a5bb806ce24207ee0
+url=https://github.com/AlternixApps/AltSIP-Releases/releases/download/macos-swift-beta-0.1.118-build132/AltSIP-Swift-0.1.118-build132-x86_64.zip
+bytes=41978785
+sha256=d30e84cbbb31b6fcfdcb3bf9e07f7603aafb3fbb4c0fb74bb8c07ff18dcee4dc
 kind=ZIP
-expires=1799940129
+expires=1799952371
