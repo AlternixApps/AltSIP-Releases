@@ -1,27 +1,15 @@
 # AltSIP Releases
 
-This repository is reserved for AltSIP binary downloads and release notes.
-Application sources and development discussions are maintained separately.
+[Скачать AltSIP](https://altsipapp.com/) · [Резервная загрузка](https://altsipapp.com/reserve/) · [Руководство](https://altsipapp.com/guide/)
 
-Windows x64 beta: [downloads and release notes](https://github.com/AlternixApps/AltSIP-Releases/releases).
-The current beta is [0.1.30](https://github.com/AlternixApps/AltSIP-Releases/releases/tag/windows-beta-0.1.30).
+Для установки Windows x64 выберите AltSIP-Setup.exe. На Mac используйте DMG для своего процессора, Apple Silicon или Intel. ZIP-пакеты предназначены для встроенного обновления.
 
-Choose `setup.exe` for installation or `portable.zip` for testing. Keep the whole
-portable folder and run its outer `AltSIP.exe`. Initial older ZIP editions need
-one fresh starter package; later versions can update in place.
+Для проверки обновлений откройте «Настройки → Обновление». Каналы старых приложений Windows и macOS до перехода на WPF и Swift закрыты. Если вы пользуетесь прежним приложением, сохраните важные данные перед установкой актуального клиента.
 
-Settings → Beta testing → Check updates. Download, then Install and restart.
-The app checks the signed feed in the background and defers update offers during
-calls. Installation keeps the profile and recording folders; failed startup rolls
-back the application image. Windows publisher signing is not connected yet.
-The update signature does not establish SmartScreen publisher reputation.
+В открытом архиве остаются три последних выпуска Windows WPF и три последних выпуска macOS Swift. Ссылки на конкретные файлы прежних выпусков могут перестать работать. Для распространения используйте [основной сайт](https://altsipapp.com/).
 
-Only application packages, checksums, signed update metadata, release notes and
-required third-party notices belong here. SIP accounts, passwords, recordings,
-diagnostics, personal test videos and signing secrets must never be uploaded.
+## Downloads
 
-Для пользователей — установщик, для тестов — ZIP. В ZIP запускайте внешний
-AltSIP.exe, сохраняя папку client рядом. Обновления: Настройки → Бета-тестирование
-→ Проверить обновления → Скачать → Установить и перезапустить.
-Аккаунты и записи остаются в прежних папках. Старым сборкам без установщика
-обновлений потребуется один новый стартовый пакет.
+Use [altsipapp.com](https://altsipapp.com/) or the [reserve](https://altsipapp.com/reserve/). For Windows use the x64 installer. For macOS choose the DMG for Intel or Apple Silicon. ZIP files are for the in-app updater. Signed update feeds and operating system publisher certificates are separate checks. Beta installers currently lack paid publisher certificates.
+
+This repository contains public distribution metadata and releases only. Keep credentials, signing secrets, diagnostics, personal files and call recordings out of this repository.
